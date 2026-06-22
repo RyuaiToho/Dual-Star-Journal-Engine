@@ -1,0 +1,143 @@
+{
+"P01": {
+"style": "田园童话水彩风",
+"dominant_colors": [
+{"name": "少女心爱心粉", "hex": "#FF758F"},
+{"name": "落日暖杏黄", "hex": "#FBC456"},
+{"name": "森林草绿", "hex": "#587B54"},
+{"name": "温润奶油白", "hex": "#FAF9F6"}
+],
+"elements": [
+{
+"name": "Today兔子与铃兰圆形插画",
+"layer": "accent",
+"hex_color": "#D08C60",
+"context_tags": ["今日份元气", "田园午后", "治愈系"],
+"matches_with": ["Thursday飞天猫咪", "星期标签"]
+},
+{
+"name": "Thursday飞天小茶猫",
+"layer": "accent",
+"hex_color": "#A37063",
+"context_tags": ["周四期待周末", "慵懒随性", "猫咪日常"],
+"matches_with": ["Today兔子与铃兰", "苹果树"]
+},
+{
+"name": "Tuesday飞鸟与松树",
+"layer": "accent",
+"hex_color": "#8F9779",
+"context_tags": ["周二日常", "自由如鸟", "森林漫步"],
+"matches_with": ["Cute/Monday标签", "黑羊与白羊"]
+},
+{
+"name": "Monday奔跑蓝兔圆形插画",
+"layer": "accent",
+"hex_color": "#3B5A85",
+"context_tags": ["周一启动", "奔跑向未来", "沉静蓝"],
+"matches_with": ["Cute/Monday标签", "复古椭圆相框"]
+},
+{
+"name": "Wednesday黑脸绵羊系列插画",
+"layer": "accent",
+"hex_color": "#2D4B32",
+"context_tags": ["周三过渡", "数羊深夜", "呆萌治愈"],
+"matches_with": ["Tuesday飞鸟与松树", "小花朵点缀"]
+},
+{
+"name": "Friday/Sunday白天鹅与小红花",
+"layer": "accent",
+"hex_color": "#E5989B",
+"context_tags": ["周末假期", "优雅闲适", "清晨湖畔"],
+"matches_with": ["天鹅复古镜框", "小字母标签"]
+},
+{
+"name": "天鹅复古画框",
+"layer": "accent",
+"hex_color": "#C67D5A",
+"context_tags": ["古典仪式感", "回忆记录", "温润木质"],
+"matches_with": ["Friday/Sunday白天鹅与小红花"]
+},
+{
+"name": "水彩风爱心重叠胶带",
+"layer": "background",
+"hex_color": "#FF8A9A",
+"context_tags": ["浪漫氛围", "手账排版边框", "少女心大爆发"],
+"matches_with": ["全页任意可爱动物元素"]
+},
+{
+"name": "复古花纹圆形相框与甜甜圈",
+"layer": "accent",
+"hex_color": "#E3A857",
+"context_tags": ["复古魔法", "下午茶时间", "暖黄秋意"],
+"matches_with": ["Thursday飞天小茶猫", "苹果树"]
+},
+{
+"name": "星期与功能功能性标签(Today/Tuesday/Monday/Thursday/Wednesday/Paper/Cute/功能方块)",
+"layer": "meta",
+"hex_color": "#4A4A4A",
+"context_tags": ["时间轴标记", "手账骨架", "每日打卡"],
+"matches_with": ["对应日期的动物插画"]
+},
+{
+"name": "风铃草椭圆复古小框",
+"layer": "meta",
+"hex_color": "#A2B38B",
+"context_tags": ["细腻留白", "微小幸福", "清新植物"],
+"matches_with": ["Friday/Sunday白天鹅与小红花", "功能方块"]
+},
+{
+"name": "小苹果树与点缀小花",
+"layer": "meta",
+"hex_color": "#DDA15E",
+"context_tags": ["画面填补", "点缀浪漫", "自然森系"],
+"matches_with": ["Today兔子与铃兰", "Thursday飞天小茶猫"]
+}
+]
+},
+"P02": {
+    "style": "治愈手绘童话风",
+    "dominant_colors": [
+      {"name": "温润奶油白", "hex": "#FAF9F5"},
+      {"name": "芥末复古绿", "hex": "#8A9A78"},
+      {"name": "元气肉桂橘", "hex": "#D98A6C"},
+      {"name": "浅米灰蓝", "hex": "#B5C4CE"}
+    ],
+    "elements": [
+      {
+        "name": "毛茸茸棕色泰迪熊与面包",
+        "layer": "accent",
+        "hex_color": "#A07156",
+        "context_tags": ["慵懒午后", "烘焙香气", "暖心陪伴"],
+        "matches_with": ["面包店招牌", "星期标签"]
+      },
+      {
+        "name": "白色小奶狗与向日葵",
+        "layer": "accent",
+        "hex_color": "#E6A15C",
+        "context_tags": ["元气启动", "夏日晴空", "活泼日常"],
+        "matches_with": ["芥末绿叶", "Today标签"]
+      },
+      {
+        "name": "纸胶带：奶油格子底纹",
+        "layer": "background",
+        "hex_color": "#EFECE6",
+        "context_tags": ["温柔打底", "日常留白", "有序生活"],
+        "matches_with": ["泰迪熊", "功能方块"]
+      },
+      {
+        "name": "纸胶带：芥末绿波点",
+        "layer": "background",
+        "hex_color": "#9CB08D",
+        "context_tags": ["复古田园", "清新跳跃", "边界点缀"],
+        "matches_with": ["白色小奶狗", "植物盆栽"]
+      },
+      {
+        "name": "英文时间与心情标签",
+        "layer": "meta",
+        "hex_color": "#4A4A4A",
+        "context_tags": ["行事历标记", "高效骨架", "复古秩序"],
+        "matches_with": ["全页具体插画"]
+      }
+    ]
+  }
+}

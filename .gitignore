@@ -1,0 +1,16 @@
+# 隐私配置文件
+heng_config.json
+
+# Python 运行缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+
+# 测试产生的临时文件
+*.pdf
+*.html
+*.log

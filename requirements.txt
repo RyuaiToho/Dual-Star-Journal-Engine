@@ -1,0 +1,15 @@
+# 🪐 Dual-Star Journal Engine Dependencies
+
+# 🖥️ 前端控制台装甲
+streamlit>=1.30.0
+
+# 🧠 核心与网关通信
+requests>=2.31.0
+fastapi>=0.100.0
+uvicorn>=0.22.0
+apscheduler>=3.10.0
+
+# 🖨️ 零重力物理渲染引擎
+pdfkit>=1.0.0
+
+# (物理降落备注: 运行此引擎仍需在物理机层面安装 wkhtmltopdf 并于 WebUI 中配置路径)
