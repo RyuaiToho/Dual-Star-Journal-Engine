@@ -30,6 +30,7 @@ Dual-Star-Journal-Engine/
 ├── 📁 core/                   # 核心引擎区
 │   ├── engine.py              # 大模型调用与内容生成
 │   ├── renderer.py            # 渲染管线：HTML → PDF → 物理打印机
+│   ├── system_prompt.txt      # 为你的AI注入灵魂
 │   └── templates/             # 手账 HTML 模板库
 ├── 📁 gateways/               # 🛰️ 消息路由网关
 │   ├── base.py                # 网关底层协议
@@ -146,6 +147,7 @@ Dual-Star-Journal-Engine/
 ├── 📁 core/                   # Core Engine Zone
 │   ├── engine.py              # LLM Invocation & Content Generation
 │   ├── renderer.py            # Rendering Pipeline: HTML → PDF → Printer
+│   ├── system_prompt.txt      # Infuse Your AI with a Soul
 │   └── templates/             # Cyber HTML Template Library
 ├── 📁 gateways/               # 🛰️ Interstellar Routing Gateways
 │   ├── base.py                # Underlying Gateway Protocols
